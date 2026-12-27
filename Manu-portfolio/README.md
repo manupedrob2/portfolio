@@ -3,7 +3,7 @@
 Landing page estática en HTML y CSS, construida con Vite.
 
 - `index.html`: contenido y estilos de la página. La paleta está en las variables de `:root`.
-- `images/`: retrato y capturas de los proyectos.
+- `images/`: retrato, fondo de la portada y capturas de los proyectos.
 
 ```bash
 npm install

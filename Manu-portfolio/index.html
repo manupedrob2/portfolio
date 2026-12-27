@@ -3,135 +3,133 @@
 <head>
 <meta charset="utf-8">
 <title>Manuel Pedrobelli</title>
-<meta name="description" content="Ingeniero de software full stack. TypeScript, Next.js, NestJS y agentes de IA en producción.">
+<meta name="description" content="Portfolio de Manuel Pedrobelli, ingeniero de software: desarrollo full stack y agentes de IA.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Mukta:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--hero:#ffffff;--on:#111214;--disc:#2448ff;--cta:#2448ff;--oncta:#fff;--band:#111214;--bsoft:#b9bbc0;--bline:#33353a;--acc:#2448ff;--onacc:#fff;--lab:#9db0ff;--p1:#dfe1e6;--p2:#2448ff;--p3:#111214;--edu:#eceef2;--onedu:#111214;--link:light-dark(#2448ff,#9db0ff);--bg:light-dark(#fff,#0f0f11);--ink:light-dark(#141416,#f3f3f5);--soft:light-dark(#54555b,#b0b0b8);--line:light-dark(#d9d9de,#313138)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--deep:#1d3557;--bg:#1a2540;--ink:#f1faee;--soft:#c3cfda;--ice:#a8dadc;--steel:#457b9d;--red:#e63946;--glass:#ffffff0d;--edge:#a8dadc24}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-section,footer{padding:clamp(52px,7vw,104px) max(5vw,20px,calc((100vw - 1240px)/2))}
-h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}
-h1,h2{font-stretch:118%;font-weight:800;line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
-h1{font-size:clamp(42px,7.2vw,100px)}
-h2{font-size:clamp(32px,4.3vw,52px);max-width:19ch}
-h3{font-size:21px;line-height:1.25;font-weight:700}
-p{max-width:64ch;text-wrap:pretty}
-a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1.5px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+section,footer{padding:clamp(48px,6vw,84px) max(5vw,18px,calc((100vw - 1140px)/2))}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+h1{font-size:clamp(38px,5.2vw,64px);font-weight:700;line-height:1.08;letter-spacing:-.025em}
+h2{font:400 clamp(40px,5vw,58px)/1 "Bebas Neue",Impact,sans-serif;letter-spacing:.01em;text-align:center;margin-bottom:clamp(28px,3.5vw,44px)}
+h3{font-size:21px;line-height:1.3;font-weight:700}
+p{text-wrap:pretty}
+a{color:inherit}a:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
 img{display:block;max-width:100%;height:auto}
+nav{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:0 30px;min-height:64px;padding:0 max(5vw,18px,calc((100vw - 1140px)/2));background:#1d3557e6;border-bottom:1px solid var(--edge);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+nav a{padding:10px 0;font-size:16px;font-weight:500;color:var(--soft);text-decoration:none;box-shadow:inset 0 0 0 var(--red);transition:box-shadow .2s,color .2s}
+nav a:hover{color:var(--ink);box-shadow:inset 0 -2px 0 var(--red)}
+nav .mp{margin-right:auto;font-size:25px;font-weight:700;letter-spacing:-.05em;color:var(--ink);box-shadow:none!important}
+.mp::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-left:4px}
 
-.hero{background:var(--hero);color:var(--on);padding-block:0;position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);grid-template-rows:auto 1fr;min-height:min(780px,94vh);overflow:hidden}
-nav{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 26px;padding-top:14px;position:relative;z-index:2}
-nav a{padding:10px 0;min-height:44px;font-weight:600;font-size:16px;text-decoration:none}nav a:hover{text-decoration:underline}
-.intro{align-self:center;padding-block:36px 64px;position:relative;z-index:2}
-.intro p{font-size:clamp(22px,2.4vw,32px);line-height:1.3;font-weight:500;margin-top:20px}
-.face{align-self:center;justify-self:end;width:min(100%,500px,66vh);aspect-ratio:1/1.15;margin-bottom:56px;position:relative;overflow:hidden;border-radius:0 0 50% 50%/0 0 43.5% 43.5%}
-.face::before{content:"";position:absolute;inset:auto 0 0;aspect-ratio:1;border-radius:50%;background:var(--disc)}
-.face img{position:absolute;width:115%;max-width:none;left:-7.5%;bottom:0}
-.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;border:2px solid currentColor;color:inherit;background:none;font:600 16px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
-.btn.full{background:var(--cta);border-color:var(--cta);color:var(--oncta)}.btn:hover{background:var(--on);border-color:var(--on);color:var(--hero)}
+.hero{min-height:min(860px,100vh);display:grid;place-items:center;padding:104px max(5vw,18px) 56px;background:linear-gradient(to top,#1a2540,#1d355700 45%,#1d355766),linear-gradient(#1d3557bf,#1d3557bf),url(./images/fondo.webp) center/cover}
+.card{width:100%;max-width:1040px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px;align-items:center;padding:clamp(28px,5vw,60px);border-radius:26px;background:#ffffff12;border:1px solid var(--edge);box-shadow:0 24px 60px #0b142680;-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px)}
+.intro p{font:400 clamp(25px,2.8vw,34px)/1.1 "Bebas Neue",Impact,sans-serif;letter-spacing:.03em;color:var(--ice);margin-top:10px}
+.face img{width:min(100%,280px);aspect-ratio:1;border-radius:50%;margin:auto;border:4px solid #ffffff26;box-shadow:0 0 70px #457b9d80}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:99px;border:1px solid #ffffff33;background:var(--glass);font-weight:600;text-decoration:none;transition:background .2s,border-color .2s}
+.btn:hover{background:#ffffff1f;border-color:var(--ice)}
+.btn.full{background:#d62f3d;border-color:#d62f3d;color:#fff}.btn.full:hover{background:#bd2532}
 
-.work{background:var(--band);color:#f5f5f5}
-.work p{color:var(--bsoft)}
-.role{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;justify-content:space-between;margin-top:40px;padding:22px 26px;background:var(--acc);border-radius:8px}
-.role h3{font-size:clamp(22px,2.4vw,28px);color:var(--onacc)}.role p{color:var(--onacc);font-weight:600}
-.role .team{flex-basis:100%;max-width:none;font-weight:400}
-.rows{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
-.rows li{border-bottom:1px solid var(--bline);padding:26px 0 28px}
-.rows h3{font-size:24px}.rows p{margin-top:8px}
-.rows .with{color:var(--lab);font-size:16px;font-weight:600}
+.role{display:flex;flex-wrap:wrap;gap:2px 24px;align-items:baseline;justify-content:space-between;padding:24px 28px;border-radius:20px;background:#457b9d40;border:1px solid #457b9d80;margin-bottom:20px}
+.role h3{font-size:clamp(22px,2.4vw,27px)}.role p{color:var(--ice);font-weight:600}.role .team{flex-basis:100%;color:var(--ink);font-weight:400}
+.ai{padding:26px 28px 28px;border-radius:20px;background:var(--glass);border:1px solid var(--edge);margin-bottom:20px}
+.ai>h3{font-size:25px;color:var(--ice);margin-bottom:16px}
+.ai>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 0}
+.ai article{display:flex;flex-direction:column;padding:0 28px;border-left:1px solid var(--edge)}.ai article:first-child{padding-left:0;border:0}.ai article:last-child{padding-right:0}
+.ai h4{margin:0;font-size:20px;line-height:1.3}.ai p{color:var(--soft);margin-top:6px;font-size:16px;line-height:1.55}
+.ai .with{color:var(--ice);font-weight:600;margin-top:auto;padding-top:12px}
+.blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.blocks article,.more article,.stack dl div{background:var(--glass);border:1px solid var(--edge);border-radius:18px;padding:22px 24px;transition:border-color .2s,background .2s}
+.blocks article:hover,.more article:hover,.stack dl div:hover{background:#ffffff17;border-color:#e6394680}
+.blocks article{display:flex;flex-direction:column;padding:26px 28px;border-radius:20px}
+.blocks h3{font-size:23px;color:var(--ice);margin-bottom:12px}
+.blocks li{position:relative;padding:0 0 10px 20px;line-height:1.5}.blocks li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--red)}
+.more p,.shots p{color:var(--soft);margin-top:6px;font-size:16px;line-height:1.55}
+.blocks .with{color:var(--ice);font-weight:600;font-size:16px;line-height:1.5;margin-top:auto;padding-top:10px}
 
-.shots{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:64px 56px;margin-top:48px}
-.shots .pic{border-radius:8px;overflow:hidden;height:clamp(260px,34vw,430px);display:grid;place-items:center;margin-bottom:22px}
-.shots .pic img{border-radius:5px;box-shadow:0 10px 26px #0004}
-.p1{background:var(--p1)}.p1 img{width:78%;align-self:start;margin-top:32px}
-.p2{background:var(--p2)}.p2 img{width:min(62%,270px);align-self:start;margin-top:32px;border-radius:14px 14px 0 0!important}
-.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px 56px;align-items:center}
-.wide .pic{margin:0;background:var(--p3)}.wide .pic img{width:86%}
-.shots p{margin-top:8px;color:var(--soft)}
-.tech{font-size:15px;font-weight:600;color:var(--ink)!important}
-.code{display:inline-block;padding:10px 0;font-weight:600;color:var(--link)}
-.more{margin-top:64px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:36px 48px;border-top:3px solid var(--ink);padding-top:30px}
+.shots{display:grid;gap:26px}
+.shots>article{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);background:var(--glass);border:1px solid var(--edge);border-radius:24px;overflow:hidden}
+.pic{height:300px;overflow:hidden;background:var(--steel)}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:top}
+.p2{display:grid;justify-items:center;background:linear-gradient(140deg,#457b9d,#1d3557)}.p2 img{width:210px;height:auto;margin-top:28px;border-radius:16px 16px 0 0;box-shadow:0 12px 34px #0008}
+.p3 img{object-position:center}
+.body{padding:clamp(24px,3.4vw,40px);align-self:center}
+.body h3{font-size:29px}.body p{font-size:17px}
+.shots .tech{color:var(--ice);font-weight:600}
+.code{display:inline-block;padding:12px 0 4px;font-weight:600;color:#ff8f98;text-underline-offset:.2em}.code:hover{color:#ffb3b9}
+.more{margin-top:26px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
 .more article{grid-column:span 2}.more article:nth-child(n+4){grid-column:span 3}
-.more p{color:var(--soft);font-size:16px;margin-top:6px}
 
-.stack{border-top:1px solid var(--line)}
-.stack dl{margin-top:40px}
-.stack div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:2px 32px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline}
-.stack dt{font-weight:600;color:var(--soft)}
-.stack dd{font-size:clamp(19px,2.1vw,25px);font-weight:600;line-height:1.35}
+.stack dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stack dt{color:var(--ice);font-size:19px;font-weight:700;margin-bottom:6px;line-height:1.3}
+.stack dd{line-height:1.6}
 
-.edu{background:var(--edu);color:var(--onedu);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 56px}
-.edu h2{font-size:clamp(30px,3.7vw,46px)}
-.edu li{border-top:2px solid;padding:16px 0 20px}.edu li p{margin-top:4px}
-.subjects{grid-column:1/-1}
-.edu .subjects ul{columns:3;column-gap:56px;margin:16px 0 20px;border-top:2px solid;padding-top:10px}
-.edu .subjects li{border:0;padding:7px 0;line-height:1.35;break-inside:avoid}
-footer{background:var(--band);color:#f5f5f5}
-.mail{display:inline-block;margin-top:28px;font-size:clamp(23px,4.4vw,54px);font-weight:700;color:var(--lab);line-height:1.2}
-footer .btn:hover{background:#f5f5f5;border-color:#f5f5f5;color:#111}
+.panel{background:var(--glass);border:1px solid var(--edge);border-radius:24px;padding:clamp(24px,4vw,48px)}
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:26px 40px;padding-bottom:30px;margin-bottom:26px;border-bottom:1px solid var(--edge)}
+.top p{color:var(--soft);margin-top:4px;font-size:16px}.top h3{color:var(--ice)}
+.uni{display:flex;gap:18px;align-items:flex-start}.uni img{width:60px;flex:none}
+.subjects ul{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 20px}
+.subjects li{background:#ffffff14;border:1px solid var(--edge);border-radius:10px;padding:6px 14px;font-size:16px;line-height:1.4}
+.subjects p{padding:14px 20px;border-radius:14px;background:#457b9d40;border:1px solid #457b9d66}
+footer{padding-bottom:72px}
+footer .panel{text-align:center}
+.mail{font-size:clamp(23px,4vw,42px);font-weight:700;line-height:1.2;text-underline-offset:.18em;text-decoration-color:var(--red);text-decoration-thickness:3px}
+footer .go{justify-content:center}
 
-@media(max-width:820px){
-.rows,.shots,.wide,.edu{grid-template-columns:minmax(0,1fr)}
-.shots{gap:48px}.shots .pic{height:clamp(260px,60vw,420px)}.p2{height:380px!important}.shots .wide .pic{height:auto;padding:24px 0}
-.more{grid-template-columns:minmax(0,1fr);gap:26px}.more article,.more article:nth-child(n+4){grid-column:auto}
+@media(max-width:940px){.blocks{grid-template-columns:minmax(0,1fr)}.stack dl{grid-template-columns:repeat(2,minmax(0,1fr))}.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+nav{gap:0;justify-content:space-between;min-height:56px}nav .mp,nav a:last-child{display:none}nav a{font-size:15px;padding:14px 0}
+.hero{min-height:0;padding-top:88px}
+.card{grid-template-columns:minmax(0,1fr);text-align:center}.face{order:-1}.face img{width:190px}.go{justify-content:center}
+.stack dl,.shots>article,.ai>div{grid-template-columns:minmax(0,1fr)}.ai article,.ai article:first-child,.ai article:last-child{padding:0;border:0}
+.pic{height:230px}
+.more{grid-template-columns:minmax(0,1fr)}.more article,.more article:nth-child(n+4){grid-column:auto}
 }
-@media(max-width:820px){.edu .subjects ul{columns:2;column-gap:32px}}
-@media(max-width:600px){
-.edu .subjects ul{columns:1}
-.hero{grid-template-columns:minmax(0,1fr);min-height:0}
-nav{gap:0;justify-content:space-between}nav a{font-size:14px}nav a:last-child{display:none}
-.intro{padding-block:28px 12px}
-.face{justify-self:center;width:min(84%,360px);margin:16px 0 44px}
-.stack div{grid-template-columns:minmax(0,1fr)}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<header class="hero" style="padding-inline:max(5vw,20px,calc((100vw - 1240px)/2))">
-  <nav aria-label="Secciones"><a href="#experiencia">Experiencia</a><a href="#proyectos">Proyectos</a><a href="#stack">Tecnologías</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a></nav>
+<nav aria-label="Secciones"><a class="mp" href="#inicio" aria-label="Inicio">MP</a><a href="#experiencia">Experiencia</a><a href="#proyectos">Proyectos</a><a href="#stack">Tecnologías</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a></nav>
+<header class="hero" id="inicio"><div class="card">
   <div class="intro">
     <h1>Manuel Pedrobelli</h1>
     <p>Ingeniero de software</p>
     <div class="go"><a class="btn full" href="#contacto">Contacto</a><a class="btn" href="https://github.com/manupedrob2">GitHub</a><a class="btn" href="https://www.linkedin.com/in/manupedrob/">LinkedIn</a></div>
   </div>
-  <div class="face"><img src="./images/manuel-retrato.webp" width="512" height="512" alt="Retrato de Manuel Pedrobelli, de frente, con remera negra"></div>
-</header>
+  <div class="face"><img src="./images/retrato.jpg" width="512" height="512" alt="Retrato de Manuel Pedrobelli"></div>
+</div></header>
 <main>
 <section class="work" id="experiencia">
   <h2>Experiencia laboral</h2>
   <div class="role"><h3>Ingeniero de Software en una startup de IA</h3><p>Marzo de 2026 a la actualidad</p><p class="team">Equipo reducido, con participación en todo el ciclo de desarrollo: frontend, backend, agentes de IA, pruebas y despliegue.</p></div>
-  <ul class="rows">
-    <li><h3>Agentes de IA</h3><p>Desarrollo de asistentes conversacionales con herramientas que leen y guardan datos, control de acceso y topes de consumo.</p><p class="with">LangChain, OpenAI</p></li>
-    <li><h3>Voz en tiempo real</h3><p>Desarrollo de agentes de voz con manejo de turnos de habla, límites de uso y medición de latencia y costo.</p><p class="with">LiveKit, Deepgram</p></li>
-    <li><h3>Evaluación de IA</h3><p>Desarrollo de suites de evaluación con casos de QA, registro de corridas y comparación entre versiones del prompt.</p></li>
-    <li><h3>Backend y APIs</h3><p>Desarrollo de servicios, modelado de datos y lógica de negocio, con sus pruebas.</p><p class="with">NestJS, Prisma, PostgreSQL</p></li>
-    <li><h3>Frontend</h3><p>Desarrollo de interfaces a partir de diseños en Figma, sistemas de diseño, paneles por rol, editores e internacionalización.</p><p class="with">React, Next.js, Tailwind CSS</p></li>
-    <li><h3>Autenticación y permisos</h3><p>Implementación de acceso con passkeys, permisos por rol y por suscripción, y consentimiento de cookies.</p></li>
-    <li><h3>Analítica y observabilidad</h3><p>Desarrollo de paneles de métricas, atribución de registros, web vitals y trazas.</p><p class="with">ClickHouse, OpenTelemetry</p></li>
-    <li><h3>Calidad y despliegue</h3><p>Desarrollo de pruebas end-to-end y configuración de entornos de prueba y despliegue.</p><p class="with">Playwright, Docker, Kubernetes</p></li>
-    <li><h3>Automatización</h3><p>Automatización de procesos de desarrollo: control de pull requests con corrección asistida por IA y scripts de entorno.</p><p class="with">GitHub Actions, GitHub Apps, Bash</p></li>
-    <li><h3>Desarrollo asistido por IA</h3><p>Uso de agentes de código en el trabajo diario, con skills para tareas repetidas y conexión a herramientas externas mediante MCP.</p><p class="with">Claude Code, MCP</p></li>
-    <li><h3>Clientes del exterior</h3><p>Trabajo directo con clientes del exterior, con comunicación en inglés.</p></li>
-    <li><h3>Relevamiento de requerimientos</h3><p>Elicitación de requerimientos con clientes y traducción a tareas de desarrollo.</p></li>
-  </ul>
+  <div class="ai"><h3>Ingeniería de IA</h3>
+    <div>
+      <article><h4>Desarrollo de agentes</h4><p>Diseño y desarrollo de agentes conversacionales basados en LLM, con integración de herramientas (tool calling) y control de costos.</p><p class="with">LangChain, OpenAI</p></article>
+      <article><h4>Agentes de voz</h4><p>Desarrollo de asistentes de voz en tiempo real, con manejo del diálogo y monitoreo de latencia.</p><p class="with">LiveKit, Deepgram</p></article>
+      <article><h4>Evals y testing de agentes</h4><p>Evaluación de la calidad de las respuestas, pruebas de regresión y comparación de prompts.</p></article>
+    </div>
+  </div>
+  <div class="blocks">
+    <article><h3>Desarrollo full stack</h3><ul><li>Diseño y desarrollo de APIs, servicios y modelos de datos.</li><li>Desarrollo de interfaces web, sistemas de diseño e internacionalización.</li><li>Autenticación y control de acceso basado en roles.</li></ul><p class="with">NestJS, Prisma, PostgreSQL, React, Next.js, Tailwind CSS</p></article>
+    <article><h3>Calidad, automatización y despliegue</h3><ul><li>Pruebas end-to-end y configuración de entornos.</li><li>Automatización de procesos y de la revisión de código.</li><li>Métricas, observabilidad y trazabilidad.</li><li>Desarrollo asistido por IA, con skills y MCP.</li></ul><p class="with">Playwright, Docker, Kubernetes, GitHub Actions, OpenTelemetry, Claude Code</p></article>
+    <article><h3>Trabajo con clientes</h3><ul><li>Comunicación directa en inglés con clientes del exterior.</li><li>Elicitación y análisis de requerimientos.</li><li>Traducción de requerimientos a tareas de desarrollo.</li></ul></article>
+  </div>
 </section>
 
 <section id="proyectos">
   <h2>Proyectos académicos y personales</h2>
   <div class="shots">
-    <article><div class="pic p1"><img src="./images/alquilando.jpg" width="805" height="817" loading="lazy" alt="Buscador de Alquilando con ubicación, fechas y propiedades destacadas"></div>
-      <h3>Alquilando</h3><p class="tech">C#, .NET, Entity Framework, Blazor, Next.js, Docker</p><p>Plataforma de gestión de alquileres turísticos, desarrollada en equipo con Scrum, desde las entrevistas y el SRS hasta la implementación. Migrada luego a una API REST con frontend en Next.js.</p><a class="code" href="https://github.com/manupedrob2/alquilando-con-nextjs" aria-label="Código de Alquilando en GitHub">Código en GitHub</a></article>
+    <article><div class="pic"><img src="./images/alquilando.jpg" width="805" height="817" loading="lazy" alt="Buscador de Alquilando con ubicación, fechas y propiedades destacadas"></div>
+      <div class="body"><h3>Alquilando</h3><p class="tech">C#, .NET, Entity Framework, Blazor, Next.js, Docker</p><p>Plataforma de gestión de alquileres turísticos, desarrollada en equipo con Scrum, desde las entrevistas y el SRS hasta la implementación. Migrada luego a una API REST con frontend en Next.js.</p><a class="code" href="https://github.com/manupedrob2/alquilando-con-nextjs" aria-label="Código de Alquilando en GitHub">Código en GitHub</a></div></article>
     <article><div class="pic p2"><img src="./images/turnos.jpg" width="350" height="740" loading="lazy" alt="Pantalla de reserva con calendario y horarios disponibles"></div>
-      <h3>Turnos para barbería</h3><p class="tech">React, Supabase, Tailwind CSS</p><p>Sistema de reservas paso a paso, con panel de administración y confirmación por WhatsApp.</p><a class="code" href="https://github.com/manupedrob2/turnos-app" aria-label="Código de Turnos en GitHub">Código en GitHub</a></article>
-    <article class="wide"><div class="pic"><img src="./images/trivia.jpg" width="1364" height="632" loading="lazy" alt="Tablero de Trivia con casilleros numerados, dado y una pregunta"></div>
-      <div><h3>Trivia</h3><p class="tech">JavaScript, Node.js, Express</p><p>Juego multijugador de preguntas y respuestas, con turnos, dado y tablero.</p><a class="code" href="https://github.com/manupedrob2/trivia-app" aria-label="Código de Trivia en GitHub">Código en GitHub</a></div></article>
+      <div class="body"><h3>Turnos para barbería</h3><p class="tech">React, Supabase, Tailwind CSS</p><p>Sistema de reservas paso a paso, con panel de administración y confirmación por WhatsApp.</p><a class="code" href="https://github.com/manupedrob2/turnos-app" aria-label="Código de Turnos en GitHub">Código en GitHub</a></div></article>
+    <article><div class="pic p3"><img src="./images/trivia.jpg" width="1364" height="632" loading="lazy" alt="Tablero de Trivia con casilleros numerados, dado y una pregunta"></div>
+      <div class="body"><h3>Trivia</h3><p class="tech">JavaScript, Node.js, Express</p><p>Juego multijugador de preguntas y respuestas, con turnos, dado y tablero.</p><a class="code" href="https://github.com/manupedrob2/trivia-app" aria-label="Código de Trivia en GitHub">Código en GitHub</a></div></article>
   </div>
   <div class="more">
     <article><h3>Conector de HERA</h3><p>Práctica Profesional Supervisada, en curso. Reescritura en TypeScript, sin dependencias, del widget que muestra métricas de artículos y revistas en DSpace, OJS y WordPress. Piso de cobertura de pruebas del 100 %.</p></article>
@@ -157,12 +155,13 @@ nav{gap:0;justify-content:space-between}nav a{font-size:14px}nav a:last-child{di
 </section>
 
 <section class="edu" id="formacion">
-  <div><h2>Formación académica</h2></div>
-  <ul>
-    <li><h3>Analista en TIC</h3><p>Facultad de Informática, Universidad Nacional de La Plata. Desde 2021, con 3 materias pendientes y egreso previsto en 2027.</p></li>
-    <li><h3>Beca de estímulo al rendimiento académico</h3><p>Otorgada por la Facultad.</p></li>
-    <li><h3>Idiomas</h3><p>Español nativo. Inglés B2 en curso, con lectura técnica fluida.</p></li>
-  </ul>
+  <h2>Formación académica</h2>
+  <div class="panel">
+  <div class="top">
+    <div class="uni"><img src="./images/unlp-logo.png" alt="Universidad Nacional de La Plata"><div><h3>Analista en TIC</h3><p>Facultad de Informática, Universidad Nacional de La Plata. Desde 2021, con 3 materias pendientes y egreso previsto en 2027.</p></div></div>
+    <div><h3>Beca de estímulo al rendimiento académico</h3><p>Otorgada por la Facultad.</p></div>
+    <div><h3>Idiomas</h3><p>Español nativo. Inglés B2 en curso, con lectura técnica fluida.</p></div>
+  </div>
   <div class="subjects"><h3>Materias aprobadas</h3>
     <ul>
       <li>Calidad en Sistemas de Software</li>
@@ -179,12 +178,13 @@ nav{gap:0;justify-content:space-between}nav a{font-size:14px}nav a:last-child{di
       <li>Taller de Lecto-comprensión y Traducción en Inglés</li>
     </ul>
     <p><strong>En curso:</strong> Práctica Profesional Supervisada</p></div>
+  </div>
 </section>
 </main>
 <footer id="contacto">
   <h2>Contacto</h2>
-  <a class="mail" href="mailto:manupedrob@gmail.com">manupedrob@gmail.com</a>
+  <div class="panel"><a class="mail" href="mailto:manupedrob@gmail.com">manupedrob@gmail.com</a>
   <div class="go"><a class="btn" href="https://www.linkedin.com/in/manupedrob/">LinkedIn</a><a class="btn" href="https://github.com/manupedrob2">GitHub</a></div>
-</footer>
+</div></footer>
 </body>
 </html>
