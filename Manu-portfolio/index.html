@@ -38,8 +38,8 @@ nav .mp{margin-right:auto;font-size:25px;font-weight:700;letter-spacing:-.05em;c
 .role{display:flex;flex-wrap:wrap;gap:2px 24px;align-items:baseline;justify-content:space-between;padding:24px 28px;border-radius:20px;background:#457b9d40;border:1px solid #457b9d80;margin-bottom:20px}
 .role h3{font-size:clamp(22px,2.4vw,27px)}.role p{color:var(--ice);font-weight:600}.role .team{flex-basis:100%;color:var(--ink);font-weight:400}
 .blocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.blocks article,.stack dl div{background:var(--glass);border:1px solid var(--edge);border-radius:18px;padding:22px 24px;transition:border-color .2s,background .2s}
-.blocks article:hover,.stack dl div:hover{background:#ffffff17;border-color:#e6394680}
+.blocks article{background:var(--glass);border:1px solid var(--edge);border-radius:18px;padding:22px 24px;transition:border-color .2s,background .2s}
+.blocks article:hover{background:#ffffff17;border-color:#e6394680}
 .blocks article{display:flex;flex-direction:column;padding:26px 28px;border-radius:20px}
 .blocks h3{font-size:23px;color:var(--ice);margin-bottom:12px}
 .blocks li{position:relative;padding:0 0 10px 20px;line-height:1.5}.blocks li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--red)}
@@ -48,6 +48,13 @@ nav .mp{margin-right:auto;font-size:25px;font-weight:700;letter-spacing:-.05em;c
 .shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .shots>article{display:flex;flex-direction:column;background:var(--glass);border:1px solid var(--edge);border-radius:24px;overflow:hidden}
 .shots p{color:var(--soft);margin-top:6px;font-size:16px;line-height:1.55}
+.stack dl{background:var(--glass);border:1px solid var(--edge);border-radius:18px;padding:10px 32px}
+.stack dl div{display:grid;grid-template-columns:250px minmax(0,1fr);gap:8px 24px;align-items:center;padding:16px 0}
+.stack dl div+div{border-top:1px solid var(--edge)}
+.stack dt{color:var(--ice);font-weight:700;font-size:18px;line-height:1.3}
+.stack dd{margin:0}.stack ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.stack li{padding:5px 13px;border-radius:8px;background:#a8dadc1c;font-size:16px;line-height:1.4}
+@media(max-width:700px){.stack dl{padding:6px 20px}.stack dl div{grid-template-columns:minmax(0,1fr)}}
 .pic{aspect-ratio:16/9;overflow:hidden;background:var(--steel)}
 .pic img{width:100%;height:100%;object-fit:cover;object-position:top}
 .p2{display:grid;justify-items:center;background:linear-gradient(140deg,#457b9d,#1d3557)}.p2 img{width:210px;height:auto;margin-top:28px;border-radius:16px 16px 0 0;box-shadow:0 12px 34px #0008}
@@ -57,9 +64,6 @@ nav .mp{margin-right:auto;font-size:25px;font-weight:700;letter-spacing:-.05em;c
 .shots .tech{color:var(--ice);font-weight:600}
 .code{display:inline-block;padding:12px 0 4px;font-weight:600;color:#ff8f98;text-underline-offset:.2em}.code:hover{color:#ffb3b9}
 
-.stack dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.stack dt{color:var(--ice);font-size:19px;font-weight:700;margin-bottom:6px;line-height:1.3}
-.stack dd{line-height:1.6}
 
 .panel{background:var(--glass);border:1px solid var(--edge);border-radius:24px;padding:clamp(24px,4vw,48px)}
 .top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:26px 40px;padding-bottom:30px;margin-bottom:26px;border-bottom:1px solid var(--edge)}
@@ -73,12 +77,12 @@ footer .panel{text-align:center}
 .mail{font-size:clamp(23px,4vw,42px);font-weight:700;line-height:1.2;text-underline-offset:.18em;text-decoration-color:var(--red);text-decoration-thickness:3px}
 footer .go{justify-content:center}
 
-@media(max-width:940px){.stack dl{grid-template-columns:repeat(2,minmax(0,1fr))}.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:940px){.top{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){
 nav{gap:0;justify-content:space-between;min-height:56px}nav .mp,nav a:last-child{display:none}nav a{font-size:15px;padding:14px 0}
 .hero{min-height:0;padding-top:88px}
 .card{grid-template-columns:minmax(0,1fr);text-align:center}.face{order:-1}.face img{width:190px}.go{justify-content:center}
-.blocks,.stack dl,.shots{grid-template-columns:minmax(0,1fr)}
+.blocks,.shots{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -130,14 +134,14 @@ nav{gap:0;justify-content:space-between;min-height:56px}nav .mp,nav a:last-child
 <section class="stack" id="stack">
   <h2>Tecnologías y herramientas utilizadas</h2>
   <dl>
-    <div><dt>Lenguajes</dt><dd>TypeScript, JavaScript, SQL, C#, Bash</dd></div>
-    <div><dt>Frontend</dt><dd>React, Next.js, Tailwind CSS, Vite, TanStack Router, shadcn/ui, Blazor</dd></div>
-    <div><dt>Backend</dt><dd>NestJS, Node.js, Express, Prisma, ASP.NET Core, Entity Framework</dd></div>
-    <div><dt>Bases de datos</dt><dd>PostgreSQL, ClickHouse, Supabase, SQLite</dd></div>
-    <div><dt>IA</dt><dd>LangChain, LiveKit, MCP, OpenAI, Anthropic, Vercel AI SDK, evaluación de agentes</dd></div>
-    <div><dt>Pruebas</dt><dd>Vitest, Playwright</dd></div>
-    <div><dt>Infraestructura</dt><dd>Docker, Kubernetes, GitHub Actions, OpenTelemetry</dd></div>
-    <div><dt>Metodologías y herramientas</dt><dd>Scrum, UML, SRS, Git, Figma, Claude Code</dd></div>
+    <div><dt>Lenguajes</dt><dd><ul><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>C#</li><li>Bash</li></ul></dd></div>
+    <div><dt>Frontend</dt><dd><ul><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>Vite</li><li>TanStack Router</li><li>shadcn/ui</li><li>Blazor</li></ul></dd></div>
+    <div><dt>Backend</dt><dd><ul><li>NestJS</li><li>Node.js</li><li>Express</li><li>Prisma</li><li>ASP.NET Core</li><li>Entity Framework</li></ul></dd></div>
+    <div><dt>Bases de datos</dt><dd><ul><li>PostgreSQL</li><li>ClickHouse</li><li>Supabase</li><li>SQLite</li></ul></dd></div>
+    <div><dt>IA</dt><dd><ul><li>LangChain</li><li>LiveKit</li><li>MCP</li><li>OpenAI</li><li>Anthropic</li><li>Vercel AI SDK</li><li>Evaluación de agentes</li></ul></dd></div>
+    <div><dt>Pruebas</dt><dd><ul><li>Vitest</li><li>Playwright</li></ul></dd></div>
+    <div><dt>Infraestructura</dt><dd><ul><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>OpenTelemetry</li></ul></dd></div>
+    <div><dt>Metodologías y herramientas</dt><dd><ul><li>Scrum</li><li>UML</li><li>SRS</li><li>Git</li><li>Figma</li><li>Claude Code</li></ul></dd></div>
   </dl>
 </section>
 
